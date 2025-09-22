@@ -12,3 +12,12 @@
 .country:hover {
   transform: scale(1.05);
 }
+
+.country-visited{
+    border: 2px solid greenyellow;
+    background-color: darkgreen;
+
+}
+.country-visited:hover {
+  transform: scale(1.05);
+}

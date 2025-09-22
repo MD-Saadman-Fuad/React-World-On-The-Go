@@ -3,3 +3,11 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
+
+.visited-flags img {
+    width: 50px;
+    height: auto;
+    margin: 5px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+}
