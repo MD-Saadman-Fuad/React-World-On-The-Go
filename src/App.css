@@ -3,3 +3,19 @@
   margin: 0 auto;
   padding: 2rem;
 }
+
+
+.card {
+  border: 2px solid goldenrod;
+  padding: 1.5rem;
+  margin: 1rem;
+  border-radius: 1rem;
+  text-align: left;
+  color: white;
+  background-color: #333;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
